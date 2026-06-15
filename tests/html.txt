@@ -1,0 +1,5 @@
+<div>
+  <h3>
+    <span id="number"></span> %
+  </h3>
+</div>
