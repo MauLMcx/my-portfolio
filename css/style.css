@@ -1345,21 +1345,28 @@ button {
 
 .social-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
 }
 
 .social-link {
-  width: 48px;
   height: 48px;
+  padding: 0 16px;
   display: flex;
   align-items: center;
-  justify-content: center;
+  gap: 8px;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
-  font-size: 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
   transition: all var(--transition-base);
   color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.social-link svg {
+  flex-shrink: 0;
 }
 
 .social-link:hover {
